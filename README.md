@@ -24,6 +24,9 @@ npx skills add coboi/skills --skill asha-blueprint
 - [asha-blueprint](skills/asha-blueprint/SKILL.md) —
   Architecture guidelines for building Java ME touchscreen applications targeting Nokia Asha platform devices using native full LCDUI.
 
+- [show-dont-tell](skills/show-dont-tell/SKILL.md) —
+  UI and UX design guidelines to enforce "show, don't tell" principles, eliminating redundant labels, placeholder spam, narrative descriptions, and decorative icons.
+
 - [valhein-ui](skills/valhein-ui/SKILL.md) —
   Architecture guidelines for building React applications using the Valhein UI component library.
 
